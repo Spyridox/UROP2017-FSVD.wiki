@@ -1,0 +1,28 @@
+- [x] read David Mount notes on Computational geometry:
+  - [x] Introduction
+  - [x] Convex hulls
+  - [x] Line segment intersections
+  - [x] Polygon triangulation (partially)
+  - [x] Halfplane intersection and point-line duality
+  - [ ] Linear Programming
+  - [x] Voronoi diagrams and Fortune's algorithm
+- [x] read chapter 7 of Computational Geometry book
+  - [x] Definitions and properties
+  - [x] Computing the Voronoi diagram
+  - [ ] Voronoi diagram of line segments (TODO: read again)
+  - [x] Farthest-point Voronoi diagram
+- [x] read and understand Aurenhammer 2006 paper
+- [ ] understand how Ipelets work
+  - [x] walk through the build process
+  - [ ] read documentation
+  - [x] compile copy of an ipelet myself
+  - [x] implement simple test ipelet
+- [ ] move this TODO list and perhaps also the temporal log to github wiki
+- [ ] read into C++ and CGAL
+  - [ ] read about C++ generic programming and templates
+  - [ ] read parts of CGAL developer manual
+  - [ ] read shortly about namespaces, new C++ features
+- [ ] implement FSVD using envelopes
+  - [ ] add function to given FCVD_HVD_Bisectors Ipelet
+  - [ ] make new function similar to FVD for points, but using segments
+- [ ] start implementing algorithm from Aurenhammer paper
