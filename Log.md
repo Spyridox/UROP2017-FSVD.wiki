@@ -35,8 +35,8 @@ ___
 Created `OurGroupIpelets/FSVD_L2/` folder with usual `lua/libCGAL_fsvd_l2.lua`,
 `fsvd_l2.cpp` and copied `CMakeLists.txt` from other Ipelets.
 Back to given FCVD_HVD_Bisectors Ipelet: implement FSVD here using envelopes.
-Moved function `FCVDStar` to number 11, inserted `FSVD` as number 10. Added
-comments everywhere and corrected some spacing and indentation.
+Moved function FCVDStar to number 11, inserted FSVD as number 10. Added comments 
+everywhere and corrected some spacing and indentation.
 
 ---
 ### 2017-07-13
@@ -44,3 +44,7 @@ Created new traits class that models `EnvelopeTraits_3` to give as traits to
 parametrise the [`Envelope_diagram_2`](http://doc.cgal.org/4.9.1/Envelope_3/classCGAL_1_1Envelope__diagram__2.html), 
 which is the minimisation diagram of the lower/upper envelope of a set of 
 surfaces.
+This traits class is in the file 
+`OurGroupIpelets/FCVD_HVD_Bisectors/L2_segment_voronoi_traits_2.h` and is for 
+now just a copy of `.../L2_voronoi_traits_2.h`. The added function 10, FSVD, 
+just does the same as function 5 (FVD for points).
