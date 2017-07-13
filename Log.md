@@ -1,9 +1,10 @@
-On this page is listed more or less everything that was done in this project.
+> #### _On this page is listed more or less everything that was done in this project._
 
 ### 2017-07-03 to 2017-07-07
 
 Read lecture notes, book chapter and paper
 
+___
 ### 2017-07-10
 
 Copied entire folder `OurGroupIpelets` to `old/OurGroupIpelets_SAVE`. Then
@@ -22,15 +23,20 @@ needed files are:
   * lua/libCGAL_testIpelet.lua
   * CMakeLists.txt (copy of the file in `FCVD_HVD_Bisectors`)
 
+___
 ### 2017-07-11
 Copied example `simple_triangulation.cpp` ipelet from documentation and tried to
 compile it and add it to Ipe. It works.
 Took `min_cricle.cpp` example from CGAL documentation, converted it into Ipelet.
 Both Ipelets are in `Test_Ipelets/`.
 
+___
 ### 2017-07-12
 Created `OurGroupIpelets/FSVD_L2/` folder with usual `lua/libCGAL_fsvd_l2.lua`,
 `fsvd_l2.cpp` and copied `CMakeLists.txt` from other Ipelets.
 Back to given FCVD_HVD_Bisectors Ipelet: implement FSVD here using envelopes.
 Moved function `FCVDStar` to number 11, inserted `FSVD` as number 10. Added
 comments everywhere and corrected some spacing and indentation.
+
+---
+### 2017-07-13
