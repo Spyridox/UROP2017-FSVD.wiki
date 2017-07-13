@@ -22,7 +22,9 @@
   - [ ] read about C++ generic programming and templates
   - [ ] read parts of CGAL developer manual
   - [ ] read shortly about namespaces, new C++ features
-- [ ] implement FSVD using envelopes
-  - [ ] add function to given FCVD_HVD_Bisectors Ipelet
-  - [ ] make new function similar to FVD for points, but using segments
+- [ ] implement initial FSVD using envelopes as new function in given `bisectors` file
+  - [x] add function to given FCVD_HVD_Bisectors Ipelet
+  - [x] make new function (FSVD) the same as fn 5 (FVD for points)
+  - [x] create new envelope traits file to be used for points
+  - [ ] try making new traits file working with segments instead of points
 - [ ] start implementing algorithm from Aurenhammer paper
