@@ -43,7 +43,7 @@ everywhere and corrected some spacing and indentation.
 Created new traits class that models `EnvelopeTraits_3` to give as traits to 
 parametrise the [`Envelope_diagram_2`](http://doc.cgal.org/4.9.1/Envelope_3/classCGAL_1_1Envelope__diagram__2.html), 
 which is the minimisation diagram of the lower/upper envelope of a set of 
-surfaces.
+surfaces.  
 This traits class is in the file 
 `OurGroupIpelets/FCVD_HVD_Bisectors/L2_segment_voronoi_traits_2.h` and is for 
 now just a copy of `.../L2_voronoi_traits_2.h`. The added function 10, FSVD, 
