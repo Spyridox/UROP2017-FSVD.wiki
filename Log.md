@@ -40,3 +40,8 @@ comments everywhere and corrected some spacing and indentation.
 
 ---
 ### 2017-07-13
+Created new traits class that models `EnvelopeTraits_3` to give as traits to 
+parametrise the [`Envelope_diagram_2`]
+(http://doc.cgal.org/4.9.1/Envelope_3/classCGAL_1_1Envelope__diagram__2.html), 
+which is the minimisation diagram of the lower/upper envelope of a set of 
+surfaces.
