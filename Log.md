@@ -1,5 +1,3 @@
-# Log
-
 On this page is listed more or less everything that was done in this project.
 
 ### 2017-07-03 to 2017-07-07
