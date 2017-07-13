@@ -1,1 +1,1 @@
-&copy Aron Fiechter - 2017
+&copy; Aron Fiechter - 2017
