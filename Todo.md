@@ -26,5 +26,6 @@
   - [x] add function to given FCVD_HVD_Bisectors Ipelet
   - [x] make new function (FSVD) the same as fn 5 (FVD for points)
   - [x] create new envelope traits file to be used for points
-  - [ ] try making new traits file working with segments instead of points
+  - [ ] make new traits file working with segments instead of points
+  - [ ] when drawing convert parabolic arcs into many small segments
 - [ ] start implementing algorithm from Aurenhammer paper
