@@ -48,3 +48,9 @@ The class is in
 `OurGroupIpelets/FCVD_HVD_Bisectors/L2_segment_voronoi_traits_2.h` and is for 
 now just a copy of `.../L2_voronoi_traits_2.h`. The added function 10, FSVD, 
 just does the same as function 5 (FVD for points).
+
+---
+### 2017-07-14 to 2017-07-16
+Discovered that the Ipelets API provided in CGAL has no function to draw 
+parabolic arcs (needed in FSVD). Solution: just convert parabolic arcs into
+many small segments (the smaller, the better).
