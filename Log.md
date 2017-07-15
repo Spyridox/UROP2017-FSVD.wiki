@@ -54,3 +54,5 @@ just does the same as function 5 (FVD for points).
 Discovered that the Ipelets API provided in CGAL has no function to draw 
 parabolic arcs (needed in FSVD). Solution: just convert parabolic arcs into
 many small segments (the smaller, the better).
+Read about Traits classes and Kernels in CGAL, read documentation for 3D 
+envelopes.
