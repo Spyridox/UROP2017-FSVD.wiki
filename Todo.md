@@ -1,3 +1,5 @@
+> #### _On this page is shown a todo list of what needed to be done in the project._
+
 - [x] read David Mount notes on Computational geometry:
   - [x] Introduction
   - [x] Convex hulls
