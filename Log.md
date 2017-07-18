@@ -76,5 +76,6 @@ ones it uses inside.
 Went back to using linear kernel for the traits class, thinking that using the 
 parabolas it would be just fine. However, it does not work, because we'd have to
 convert the parabolic arcs to lists of segments directly at creation, and we would
-lose accuracy.
-Branch to try using again a different base traits class: `Arr_polycurve_traits_2`
+lose accuracy.  
+Branch on `approach/use-polycurve-traits` to try using again a different base 
+traits class: `Arr_polycurve_traits_2`
