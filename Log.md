@@ -56,3 +56,25 @@ parabolic arcs (needed in FSVD). Solution: just convert parabolic arcs into
 many small segments (the smaller, the better).
 Read about Traits classes and Kernels in CGAL, read documentation for 3D 
 envelopes.
+
+---
+### 2017-07-17
+Converted `.../L2_segment_voronoi_traits_2.h` to use `Conic_traits` to be able
+to use conic arcs. Implemented functions for distance between points and for 
+distance between a point and a segment.
+Implemented two functor objects in the traits class: the one that computes the
+projected boundaries of a monotone surface (which in our case just returns an 
+empty iterator, because our surfaces represent distance functions for segments 
+and are infinite) and the one that makes a surface xy_monotone, which also does
+nothing because our distance function surfaces are already xy_monotone.
+Found a Parabola class, included it but the program does not compile because to
+the `upper_envelope` function we are giving segments of a different kind than the
+ones it uses inside.
+
+---
+### 2017-07-18
+Went back to using linear kernel for the traits class, thinking that using the 
+parabolas it would be just fine. However, it does not work, because we'd have to
+convert the parabolic arcs to lists of segments directly at creation, and we would
+lose accuracy.
+Branch to try using again a different base traits class: `Arr_polycurve_traits_2`
