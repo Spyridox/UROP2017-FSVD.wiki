@@ -78,4 +78,6 @@ parabolas it would be just fine. However, it does not work, because we'd have to
 convert the parabolic arcs to lists of segments directly at creation, and we would
 lose accuracy.  
 Branch on `approach/use-polycurve-traits` to try using again a different base 
-traits class: `Arr_polycurve_traits_2`
+traits class: `Arr_polycurve_traits_2`  
+Branch on `apporach/use-approximated-arcs` to keep trying to use approximated arcs
+already during computation. This branch is just used personally, not at work.
