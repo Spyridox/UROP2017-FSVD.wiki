@@ -81,3 +81,14 @@ Branch on `approach/use-polycurve-traits` to try using again a different base
 traits class: `Arr_polycurve_traits_2`  
 Branch on `apporach/use-approximated-arcs` to keep trying to use approximated arcs
 already during computation. This branch is just used personally, not at work.
+
+---
+### 2017-07-19
+Branch `approach/use-polycurve-traits` is now back to conic_traits, polycurve was 
+not necessary.
+
+---
+### 2017-07-20
+Added test to draw diagram vertexes. In the diagram, for now the intersection of
+two distance function surfaces is a random parabolic arc from one segment's source
+to the other segment's target.
