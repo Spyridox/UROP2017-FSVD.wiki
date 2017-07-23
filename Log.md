@@ -1,6 +1,6 @@
 > #### _On this page is listed more or less everything that was done in this project._
 
-### 2017-07-03 to 2017-07-07
+### 2017-07-03 to 2017-07-09
 
 Read lecture notes, book chapter and paper
 
@@ -85,10 +85,16 @@ already during computation. This branch is just used personally, not at work.
 ---
 ### 2017-07-19
 Branch `approach/use-polycurve-traits` is now back to conic_traits, polycurve was 
-not necessary.
+not necessary. Renamed branch to `approach/use-conic-traits`.
 
 ---
 ### 2017-07-20
 Added test to draw diagram vertexes. In the diagram, for now the intersection of
 two distance function surfaces is a random parabolic arc from one segment's source
 to the other segment's target.
+
+---
+### 2017-07-21 to 2017-07-23
+Analysed parabola equation to be able to derive the coefficients from the 
+supporting line of a segment (which is the directrix) and a point (the focus). The
+result is in `doc/parabola.pdf`.
