@@ -98,3 +98,15 @@ to the other segment's target.
 Analysed parabola equation to be able to derive the coefficients from the 
 supporting line of a segment (which is the directrix) and a point (the focus). The
 result is in `doc/parabola.pdf`.
+
+---
+### 2017-07-24
+Changed number types here and there, changed logic of `arc_to_segments` to not 
+include a square root because the number types did not support it.
+The current ipelet should "work" with two segments, in the sense that it draws a
+circular arc defined by two endpoints of one segment and one endpoint of the other.
+It does not work yet. Everything seems fine, except the actual drawing, which 
+somehow ends up with no segment to draw.
+
+---
+### 2017-07-25
