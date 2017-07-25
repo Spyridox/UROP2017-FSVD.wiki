@@ -14,12 +14,12 @@
   - [ ] Voronoi diagram of line segments (TODO: read again)
   - [x] Farthest-point Voronoi diagram
 - [x] read and understand Aurenhammer 2006 paper
-- [ ] understand how Ipelets work
+- [x] understand how Ipelets work
   - [x] walk through the build process
-  - [ ] read documentation
+  - [x] read documentation
   - [x] compile copy of an ipelet myself
   - [x] implement simple test ipelet
-- [ ] move this TODO list and perhaps also the temporal log to github wiki
+- [x] move this TODO list and perhaps also the temporal log to github wiki
 - [ ] read into C++ and CGAL
   - [ ] read about C++ generic programming and templates
   - [ ] read parts of CGAL developer manual
@@ -27,7 +27,9 @@
 - [ ] implement initial FSVD using envelopes as new function in given `bisectors` file
   - [x] add function to given FCVD_HVD_Bisectors Ipelet
   - [x] make new function (FSVD) the same as fn 5 (FVD for points)
-  - [x] create new envelope traits file to be used for points
-  - [ ] make new traits file working with segments instead of points
-  - [ ] when drawing convert parabolic arcs into many small segments
+  - [x] create new envelope traits file to be used for segments
+  - [x] make new traits file working with segments instead of points
+  - [ ] make ipelet create bisector between a segment and the endpoint of the other
+  - [ ] consider intersecting segments
+  - [x] when drawing convert parabolic arcs into many small segments
 - [ ] start implementing algorithm from Aurenhammer paper
