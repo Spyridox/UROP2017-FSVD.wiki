@@ -110,3 +110,7 @@ somehow ends up with no segment to draw.
 
 ---
 ### 2017-07-25
+The list where to put the segments in the arc to segments conversion was passed by
+value and not by reference. Now it works.
+The ipelet now draws the bisector between a segment and the closest endpoint of the 
+other segment.
