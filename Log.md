@@ -112,5 +112,11 @@ somehow ends up with no segment to draw.
 ### 2017-07-25
 The list where to put the segments in the arc to segments conversion was passed by
 value and not by reference. Now it works.
-The ipelet now draws the bisector between a segment and the closest endpoint of the 
-other segment.
+Started implementing construction of unbounded rays of plane bisector of two 
+segments; using the convex hull of the segments' endpoints, it is possible to find 
+the two pairs of points that are from the two different segments: the unbounded rays 
+are inside the bisectors of these two pairs of points. The hull algorithm seems to 
+not be working for now.
+
+---
+### 2017-07-26
