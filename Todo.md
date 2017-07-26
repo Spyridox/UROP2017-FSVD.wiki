@@ -29,7 +29,7 @@
   - [x] make new function (FSVD) the same as fn 5 (FVD for points)
   - [x] create new envelope traits file to be used for segments
   - [x] make new traits file working with segments instead of points
-  - [ ] make ipelet create bisector between a segment and the endpoint of the other
+  - [ ] make ipelet create unbounded edges of the two segments bisector
   - [ ] consider intersecting segments
   - [x] when drawing convert parabolic arcs into many small segments
 - [ ] start implementing algorithm from Aurenhammer paper
