@@ -120,3 +120,6 @@ not be working for now.
 
 ---
 ### 2017-07-26
+Computing the hull works. For now the Ipelet draws the edges of the hull that connect
+the two segments. These edges are the ones that are orthogonal to the unbounded
+rays of the bisector.
