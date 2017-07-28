@@ -123,3 +123,15 @@ not be working for now.
 Computing the hull works. For now the Ipelet draws the edges of the hull that connect
 the two segments. These edges are the ones that are orthogonal to the unbounded
 rays of the bisector.
+
+---
+### 2017-07-27
+Drawing the connecting hull segments works also for intersecting segments thanks to 
+a logic reordering. The "plane separation" lines for both segments are saved inside a 
+pair of pairs (these lines are the four lines perpendicular to the endpoint of the 
+two segments.
+
+---
+### 2017-07-28
+The four "plane separation" lines are all oriented so that the inner part of the 
+segment they refer to is on their right.
