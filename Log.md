@@ -135,3 +135,8 @@ two segments.
 ### 2017-07-28
 The four "plane separation" lines are all oriented so that the inner part of the 
 segment they refer to is on their right.
+
+---
+### 2017-07-31
+The four lines referenced before were not actually oriented in the correct way, so 
+that was fixed. 
