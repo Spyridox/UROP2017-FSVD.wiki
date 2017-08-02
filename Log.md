@@ -139,4 +139,10 @@ segment they refer to is on their right.
 ---
 ### 2017-07-31
 The four lines referenced before were not actually oriented in the correct way, so 
-that was fixed. 
+that was fixed. For all unbounded rays, the "farthest" intersection with the four
+lines (along the direction of the ray) is found, and the ray is made to start from 
+there. The ray is then converted into a very long segment, so that it can be saved
+in the diagram (because of the curve type that the `Arr_traits` class supports).
+
+---
+### 2017-08-02
