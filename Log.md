@@ -154,3 +154,6 @@ solve using CGAL. We obtain two values of `x` for each line, and we choose the
 corresponding value of `y` easily by using the equation of the line.  
 We can then construct the parabolic arc between the starting point of the ray found 
 in the previous step and the intersection found in this step.
+
+---
+### 2017-08-03
