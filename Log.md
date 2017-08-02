@@ -146,3 +146,11 @@ in the diagram (because of the curve type that the `Arr_traits` class supports).
 
 ---
 ### 2017-08-02
+For the next step we need to find the intersection of the parabolic arc with one of
+the delimiter lines. To do this, we can inject the equation of the line in the 
+equation of the supporting parabola to obtain a quadratic equation in x that we can
+solve using CGAL. We obtain one single value of `x` because the intersection must be
+with a line that is tangent to the parabola. We get the corresponding value of `y`
+easily by using the equation of the line. We can then construct the parabolic arc
+between the starting point of the ray found in the previous step and the intersection
+found in this step.
