@@ -157,3 +157,10 @@ in the previous step and the intersection found in this step.
 
 ---
 ### 2017-08-03
+The function that finds the intersection (that is the start point of the unbounded 
+ray), called `find_unbounded_ray_start_point`, also returns some information about 
+which endpoint of which segment generated the orthogonal line that was involved in 
+the intersection.  
+A `Parabola` class has been added to deal with the computation of intersections of 
+an unbounded parabola with a line. It also contains some functions to create bounded
+arcs, returning `Curve_2` objects.
