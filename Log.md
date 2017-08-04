@@ -162,5 +162,11 @@ ray), called `find_unbounded_ray_start_point`, also returns some information abo
 which endpoint of which segment generated the orthogonal line that was involved in 
 the intersection.  
 A `Parabola` class has been added to deal with the computation of intersections of 
-an unbounded parabola with a line. It also contains some functions to create bounded
-arcs, returning `Curve_2` objects.
+an unbounded parabola with a line. It will also contains some functions to create 
+bounded arcs, returning `Curve_2` objects.  
+Most of what has been just said has still to be implemented.
+
+---
+### 2017-08-04
+Implemented the intersections calculator in the `Parabola` class. In the future it
+might be better to move this to a separate file.
