@@ -169,4 +169,29 @@ Most of what has been just said has still to be implemented.
 ---
 ### 2017-08-04
 Implemented the intersections calculator in the `Parabola` class. In the future it
-might be better to move this to a separate file.
+might be better to move this to a separate file.  
+Also implemented `has_on` and `construct_parabolic_arc` methods.
+
+---
+### 2017-08-07
+Finished description of parabola-line intersection in `doc/parabola.pdf`.  
+Added methods to check whether a point is on the positive side or on the negative
+side of the parabola (`Parabola` class); both methods call the `evaluate` method.  
+After analysing more accurately the orientation of the directrix and of the
+parabola, every coefficient in the construction of the parabola was changed sign,
+so that the parabola and the directrix would have both the same orientation.  
+This way, points on the parabola can be projected on the directrix to be sorted
+according to which order they appear on the parabola.
+
+---
+### 2017-08-08
+Logic change in function `find_unbounded_ray_start_point`, renamed to 
+`find_unbounded_ray`: returns a pair with the Ray itself and information about
+which segment endpoint has an orthogonal line that intersects the source of the
+ray. This way we preserve information about the direction of the bisector.  
+Added comments delineating the steps to compute the rest of the bisector.
+
+---
+### 2017-08-09
+Implemented function to find the next (closest) intersection in a given direction,
+starting from a specific point.
