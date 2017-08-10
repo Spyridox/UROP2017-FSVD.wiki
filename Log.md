@@ -194,4 +194,15 @@ Added comments delineating the steps to compute the rest of the bisector.
 ---
 ### 2017-08-09
 Implemented function to find the next (closest) intersection in a given direction,
-starting from a specific point.
+starting from a specific point. It uses a helper function that given a point and a
+list of points finds the closest point in the list and returns it.  
+All instances where `k.construct_midpoint_2_object()(...)` was used are converted to
+using the much simpler `CGAL::midpoint(...)`.
+
+---
+### 2017-08-10
+We need converters of objects between different number types for some specific 
+computations. They were added.  
+The function to determine the position of a point with respect to the two segments 
+was implemented (the two segments are represented by their couples of lines orthogonal
+to their endpoints, which in the code are `Delimiter_lines`).
