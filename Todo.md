@@ -32,5 +32,9 @@
   - [x] make ipelet create unbounded edges of the two segments bisector
   - [x] consider intersecting segments
   - [x] when drawing convert parabolic arcs into many small segments
-  - [ ] continue computing bisector part made of parabolic arcs
+  - [ ] continue computing bisector part made of parabolic arcs and segments
+    - [x] create `Parabola` class to provide methods for construction and intersection
+    - [x] create loop to compute all "internal" pieces of the bisector, considering three cases
+    - [ ] extend this to work also in the case of intersecting segments
+  - [ ] find solution to keep also collinear points in convex hull computation when finding unbounded rays
 - [ ] start implementing algorithm from Aurenhammer paper
