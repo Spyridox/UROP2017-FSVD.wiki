@@ -206,3 +206,15 @@ computations. They were added.
 The function to determine the position of a point with respect to the two segments 
 was implemented (the two segments are represented by their couples of lines orthogonal
 to their endpoints, which in the code are `Delimiter_lines`).
+
+---
+### 2017-08-11
+Created function to determine "general" direction of a line, i.e. in a range of 180˚
+around a given direction or in the other 180˚.  
+Found out all assertions were deactivated in this code, found a way to reactivate them.
+Corrected code according to now active assertions; most worked already.  
+Start implementing function to get next intersection on a parabola (in the direction of 
+the directrix of the parabola).
+
+---
+### 2017-08-14
