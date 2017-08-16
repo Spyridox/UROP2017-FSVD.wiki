@@ -218,3 +218,17 @@ the directrix of the parabola).
 
 ---
 ### 2017-08-14
+Corrected parts of the constructor of a `Parabola`, added some debug printing. To see the
+printing, start Ipe using the terminal by executing the script
+`/Applications/Ipe.app/Contents/MacOS/ipe`.  
+Finished implementing the next intersection method for a parabola; the Ipelet now draws
+the two rays of the bisector, plus one of the first parabolic arcs.  
+Started implementing method to get the tangent of a parabola at a given point.
+
+---
+### 2017-08-16
+Finished method to find tangent, then implemented the other two cases in the loop that 
+computes the different parts of the plane bisector for two segments.
+Added prompt to ask the user for a precision value when converting the parabolic arcs to 
+segments.  
+The Ipelet works for disjoint segments! (Some corner cases crash.)
