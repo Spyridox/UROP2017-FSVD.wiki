@@ -37,4 +37,5 @@
     - [x] create loop to compute all "internal" pieces of the bisector, considering three cases
     - [ ] extend this to work also in the case of intersecting segments
   - [ ] find solution to keep also collinear points in convex hull computation when finding unbounded rays
+  - [ ] normalise vectors when creating very long segments to represent unbounded rays
 - [ ] start implementing algorithm from Aurenhammer paper
