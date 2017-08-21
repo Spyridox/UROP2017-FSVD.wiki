@@ -231,4 +231,14 @@ Finished method to find tangent, then implemented the other two cases in the loo
 computes the different parts of the plane bisector for two segments.
 Added prompt to ask the user for a precision value when converting the parabolic arcs to 
 segments.  
-The Ipelet works for disjoint segments! (Some corner cases crash.)
+The Ipelet works for drawing the bisector of two disjoint segments! (Some corner cases 
+crash.)
+
+---
+### 2017-08-21
+Implemented last two functor necessary to compute the upper envelope. With more than two 
+segments everything seems to not work. This is because the bisector should be unlimited but
+we have the "very long" segments as the unbounded rays.  
+Tried implementing a boundary box, first for the easy case of the point VD (on branch
+`approach/add-projected-boundary`), then applied the same thing for FSVD; it works somewhat
+if all segments are horizontal or all vertical. It's not ok, and also pretty weird.
