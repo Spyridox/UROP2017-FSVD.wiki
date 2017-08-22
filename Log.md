@@ -241,4 +241,9 @@ segments everything seems to not work. This is because the bisector should be un
 we have the "very long" segments as the unbounded rays.  
 Tried implementing a boundary box, first for the easy case of the point VD (on branch
 `approach/add-projected-boundary`), then applied the same thing for FSVD; it works somewhat
-if all segments are horizontal or all vertical. It's not ok, and also pretty weird.
+if all segments are horizontal or all vertical. It's not ok, and also pretty weird.  
+It could be that this is due to having the boundary box and the non unbounded rays.
+
+### 2017-08-22
+Started abstracting construction of non-unbounded part of bisector (the `while` loop) so 
+that it can be used for the intersecting case too (it has to run twice in that case).
