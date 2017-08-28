@@ -236,14 +236,55 @@ crash.)
 
 ---
 ### 2017-08-21
-Implemented last two functor necessary to compute the upper envelope. With more than two 
+Implemented last two functors necessary to compute the upper envelope. With more than two 
 segments everything seems to not work. This is because the bisector should be unlimited but
 we have the "very long" segments as the unbounded rays.  
-Tried implementing a boundary box, first for the easy case of the point VD (on branch
+Tried implementing a boundary square, first for the easy case of the point VD (on branch
 `approach/add-projected-boundary`), then applied the same thing for FSVD; it works somewhat
 if all segments are horizontal or all vertical. It's not ok, and also pretty weird.  
 It could be that this is due to having the boundary box and the non unbounded rays.
 
+---
 ### 2017-08-22
 Started abstracting construction of non-unbounded part of bisector (the `while` loop) so 
-that it can be used for the intersecting case too (it has to run twice in that case).
+that it can be used for the intersecting case too (it has to run twice in that case).  
+Also added two cases at the beginning of the bisector calculation to account for two 
+degenerate cases (when both segments are a point or one is a point and the other is a 
+segment; only the first one is implemented for now though).  
+
+---
+### 2017-08-23
+Debugged for a long time to find a pretty bad bug in the `find_unbounded_ray` function.
+The bug was corrected easily.
+
+---
+### 2017-08-24
+Thinking the Ipelet didn't work correctly because of the use of a boundary instead of the 
+unbounded rays, started changing to `Arr_algebraic_segments_traits_2` on branch
+`approach/use-algebraic-segment-traits`. After reading the documentation more carefully,
+realised that using this class would mean that the `X_monotone_curve_2` pieces of the
+bisector would need to have integer x coordinates, which is not good. Abandoned the idea.
+
+---
+### 2017-08-25
+Refactored some code to remove unused parts, also found a possible new cause of the 
+errors in the Ipelet: it could be that everything is caused by the slight approximations 
+of having some parts of the bisector just slightly disconnected; this is the case for the
+internal straight parts of the bisector.  
+In fact, after removing this approximation for the cases in which this internal part of 
+the bisector was part of the bisector of two endpoints (being them both rational, the 
+bisector is also rational), some more cases started working on the Ipelet.  
+Also changed the bisector computation to keep all `Curve_2` objects stored in a list and
+add them to the `OutputIterator` only at the end.
+
+---
+### 2017-08-28
+
+---
+### 2017-08-29
+
+---
+### 2017-08-30
+
+---
+### 2017-08-31
