@@ -290,6 +290,7 @@ constructor that takes as parameters:
     algebraic segment are given)
   * the coefficients of the supporting conic of the previous arc
   * the coefficients of the supporting conic of the following arc
+
 This `Curve_2` constructor then creates the curve and finds by itself the correct
 endpoints by finding the intersections of the supporting conic with the previous and
 the next one that are closest to the given approximate endpoints.  
