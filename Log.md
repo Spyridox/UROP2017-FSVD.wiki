@@ -278,10 +278,42 @@ Also changed the bisector computation to keep all `Curve_2` objects stored in a 
 add them to the `OutputIterator` only at the end.
 
 ---
-### 2017-08-28
-
----
-### 2017-08-29
+### 2017-08-28 to 2017-08-29
+Implemented methods to get an approximated rational segment given an algebraic segment
+and two arcs: the one that precedes it and the one that follows it.  
+From the approximated rational segment then the supporting line is extracted, and the 
+correct segment that connects the two curves is computed by using the `Curve_2` 
+constructor that takes as parameters:
+  * the coefficients of the supporting conic of the arc (so the ones of the line)
+  * the orientation of the curve (collinear, since it's a segment)
+  * the approximations of two endpoints of the curve (the endpoints of the original
+    algebraic segment are given)
+  * the coefficients of the supporting conic of the previous arc
+  * the coefficients of the supporting conic of the following arc
+This `Curve_2` constructor then creates the curve and finds by itself the correct
+endpoints by finding the intersections of the supporting conic with the previous and
+the next one that are closest to the given approximate endpoints.  
+Of course, the precondition is that the supporting line of the found rational 
+approximation of the algebraic segment intersects both the previous and the next 
+conics given.  
+A particularity of the bisector is that the exact segment between the two arcs (the
+algebraic segment) intersects them both at a tangency point. Therefore, to make sure
+that the supporting line of the rational approximation actually intersects the curves 
+too, it suffices to look at the orientation of the two arcs and just either rotate or
+move the algebraic segment up or down.  
+The newly created curve has the new computed endpoints. The previous curve's target
+endpoint is updated, as well as the next curve's source. This results in the three
+pieces of the bisector to be completely connected.  
+All of this is implemented in the methods:
+  * `Rat_line_2 get_approximated_inner_segment_supporting_line(
+      Alg_segment_2& segment,
+      Curve_2& prev_arc,
+      Curve_2& next_arc
+    ) const;`
+  * `static Rat_segment_2 slightly_rotate_segment(Alg_segment_2 s, bool ccw);`
+  * `static Rat_segment_2 slightly_translate_segment(Alg_segment_2 s, bool up);`
+  * `template <class K> static Quadrant general_direction(typename K::Segment_2 s);`
+  * `static RT approximate_algebraic(AT n, bool up);`
 
 ---
 ### 2017-08-30
