@@ -318,6 +318,20 @@ All of this is implemented in the methods:
 
 ---
 ### 2017-08-30
+Modified computation of bisector approximation to deal with the cases in which the
+parts that are supporting line bisectors are the first or last internal parts of the
+bisector (i.e. just after the starting unbounded ray or before the ending unbounded ray).
+In these cases the segment does not need to be approximated as it is just an extension of
+the ray.  
+Also changed the order in which the bisector parts are added to the `OutputIterator o`:
+before, the rays (approximated to very long segments) were added already at the beginning;
+now, all pieces of the bisector are added "in order".
 
 ---
 ### 2017-08-31
+Added drawings for tests, duplicated the Ipelet to create the SVD counterpart (it just 
+takes the lower envelope instead of the upper envelope).
+Started creating better approximation of the bisector part that is a supporting line 
+bisector in the case in which the segments intersect.
+Modified computation to take into account bisector of two completely collinear 
+segments, in which case the bisector is just a line.
