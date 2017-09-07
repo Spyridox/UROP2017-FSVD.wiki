@@ -335,3 +335,20 @@ Started creating better approximation of the bisector part that is a supporting 
 bisector in the case in which the segments intersect.
 Modified computation to take into account bisector of two completely collinear 
 segments, in which case the bisector is just a line.
+
+---
+### 2017-09-07 to 2017-09-08
+Implemented approximation of part of bisector that is on the bisector of the two 
+supporting lines of the two segments in the case in which the segments intersect. In this
+case, there are two main parts of the bisector, and now they do not cross, but "touch"
+at the intersections of the two segments, where they both make a right turn.
+
+---
+### 2017-09-08 to 2017-09-12
+Wrote project report draw during spare time.
+
+---
+### 2017-09-12 to 2017-09-13
+Wrote final version of project report. Sadly, the Ipelet only works for simple cases, and
+even crashes in some specific cases for obscure reasons related to the 
+`upper_envelope_3` (respectively `lower`) algorithm.
