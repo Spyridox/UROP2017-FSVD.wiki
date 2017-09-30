@@ -17,7 +17,7 @@ Files removed:
   * `temp`
   * `inputs/*`
 
-Created new folder TestIpelet to try creting an Ipelet from scratch. The only
+Created new folder TestIpelet to try creating an Ipelet from scratch. The only
 needed files are:
   * test.cpp
   * lua/libCGAL_testIpelet.lua
@@ -349,6 +349,8 @@ Wrote project report draw during spare time.
 
 ---
 ### 2017-09-12 to 2017-09-13
-Wrote final version of project report. Sadly, the Ipelet only works for simple cases, and
-even crashes in some specific cases for obscure reasons related to the 
-`upper_envelope_3` (respectively `lower`) algorithm.
+Wrote the first final version of project report.
+
+---
+### 2017-09-19 to 2017-10-02
+Wrote the second final version of project report, with more pictures and more in depth explanations.
